@@ -1,5 +1,39 @@
 # id-photo-cropper
 
+## English
+
+id-photo-cropper is a browser-based ID photo cropping and layout tool built with Vite, React, and TypeScript. It helps users upload a local portrait, select a standard ID photo size, visually crop the image, replace the background color, generate a single ID photo, and export printable layouts such as 2×2, 3×3, or custom rows and columns.
+
+All image processing runs locally in the browser. Photos are not uploaded to any server, and the project does not require a backend, login system, or database.
+
+### Features
+
+- Upload and crop local photos directly in the browser
+- Standard ID photo sizes with automatic crop aspect ratios
+- Drag and zoom support for visual crop adjustment
+- One-click background replacement powered by `@imgly/background-removal`
+- White, blue, red, and custom background colors
+- Crop guides including rule-of-thirds lines and face reference lines
+- Canvas-based output with exact pixel dimensions
+- Single photo, 2×2, 3×3, and custom layout generation
+- PNG and JPG downloads
+- Responsive layout for desktop and mobile browsers
+
+### Supported Photo Sizes
+
+| Name | Physical Size | Pixel Size | Background |
+| --- | --- | --- | --- |
+| One inch | 25mm × 35mm | 295px × 413px | White, blue, red |
+| Large one inch | 33mm × 48mm | 390px × 567px | White, blue, red |
+| Two inch | 35mm × 49mm | 413px × 579px | White, blue, red |
+| Small two inch | 35mm × 45mm | 413px × 531px | White, blue, red |
+| China ID card | 26mm × 32mm | 358px × 441px | White |
+| China passport | 33mm × 48mm | 390px × 567px | White |
+| US visa | 51mm × 51mm | 600px × 600px | White |
+| Japan ID photo | 30mm × 40mm | 354px × 472px | White, blue |
+
+## 中文
+
 证件照可视化裁剪与排版工具。项目使用 Vite + React + TypeScript 开发，图片裁剪和背景替换均在浏览器本地完成，不会上传用户照片，不需要后端、登录或数据库。
 
 ## 功能特点
