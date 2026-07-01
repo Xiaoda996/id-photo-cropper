@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+vite-dev*.log
+dev-all*.log
+*.tsbuildinfo
+background-removal-data-*.tgz
+public/background-removal-data/
